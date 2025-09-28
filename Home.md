@@ -1,13 +1,13 @@
 Welcome to the repo where i put the map "Offshore Armament" and "Undersea Fortress Armament"
 
-
-
-
-
 ***
 
 > "Offshore Armament" current layout:
-<img width="600" height="500" alt="image_offshore_armament-4" src="https://github.com/user-attachments/assets/c18ae4f6-7229-471d-9ac9-5b74951351d1" />
+<img width="600" height="500" alt="image_offshore_armament-5" src="https://github.com/user-attachments/assets/f6cdf978-89e6-419e-b9fa-d01b444ec8eb" />
+
+
+
+
 
 
 
